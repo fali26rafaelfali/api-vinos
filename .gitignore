@@ -1,0 +1,10 @@
+# Cachés de Python
+__pycache__/
+*.pyc
+
+# Temporales de Excel
+~$*.xlsx
+
+# Sistema
+.DS_Store
+Thumbs.db
